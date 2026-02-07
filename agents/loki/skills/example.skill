@@ -1,0 +1,5 @@
+{
+  "name": "example-skill",
+  "description": "Sample skill for Loki.",
+  "command": "echo Hello from Loki"
+}

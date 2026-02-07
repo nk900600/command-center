@@ -1,0 +1,82 @@
+# ────────────────────────────────────────────────
+#              Common to both frontend & backend
+# ────────────────────────────────────────────────
+
+# Dependencies
+**/node_modules/
+**/node_modules
+
+# Environment variables (never commit secrets!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+~*
+
+# Testing coverage
+**/coverage/
+**/coverage
+
+# ────────────────────────────────────────────────
+#                   React / Frontend
+# ────────────────────────────────────────────────
+
+# Build output (Create React App, Vite, Next.js, etc.)
+**/build/
+**/dist/
+**/out/
+**/.next/
+**/storybook-static/
+
+# Dependency management extras
+**/.pnp
+**/.pnp.js
+**/package-lock.json    # ← optional: many teams commit this now
+**/yarn.lock             # ← keep only one of these two
+
+# TypeScript / transpiled files
+**/*.tsbuildinfo
+**/.eslintcache
+
+# ────────────────────────────────────────────────
+#                   Node.js / Backend
+# ────────────────────────────────────────────────
+
+# Build / transpiled output (if using tsc, esbuild, etc.)
+**/dist/
+**/build/
+
+# Local development databases / files (if any)
+*.sqlite
+*.sqlite3
+*.db
+
+# PM2 / process managers
+pm2.log
+pm2.*
+
+# Optional: if you use Jest + backend tests
+**/coverage/

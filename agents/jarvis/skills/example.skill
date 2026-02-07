@@ -1,0 +1,5 @@
+{
+  "name": "example-skill",
+  "description": "A sample skill to show where your custom skills go.",
+  "command": "echo Hello from {{agent}}"
+}
